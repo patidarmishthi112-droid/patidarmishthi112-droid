@@ -1,1 +1,5 @@
-I am Misthi Patidar, an Integrated MCA student at IIPS, DAVV, Indore. I am passionate about programming and technology. Currently, I am learning C and Java and exploring software development. I enjoy learning new skills, solving problems, and improving my technical knowledge. My goal is to become a skilled software developer
+I'm Misthi Patidar, an Integrated MCA student at IIPS, DAVV, Indore.
+🚀 Passionate about programming, technology & innovation.
+🌱 Currently learning C,  & software development. 
+🎯 Aspiring Software Developer.
+
